@@ -1,0 +1,37 @@
+<mxfile host="Electron">
+  <diagram name="ページ-1" id="BRLQlDABeR7JPNN2AI0k">
+    <mxGraphModel dx="793" dy="532" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HA0F9k9HLRp7-agvhYo7-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="480" x="200" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="HA0F9k9HLRp7-agvhYo7-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;勤怠管理アプリ&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="90" x="200" y="217.5" as="geometry" />
+        </mxCell>
+        <mxCell id="HA0F9k9HLRp7-agvhYo7-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ホーム" vertex="1">
+          <mxGeometry height="30" width="60" x="290" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="HA0F9k9HLRp7-agvhYo7-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="月別記録" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="HA0F9k9HLRp7-agvhYo7-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="従業員一覧" vertex="1">
+          <mxGeometry height="30" width="70" x="400" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="HA0F9k9HLRp7-agvhYo7-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="〇〇さん▼" vertex="1">
+          <mxGeometry height="30" width="110" x="560" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="HA0F9k9HLRp7-agvhYo7-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="150" width="120" x="555" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="HA0F9k9HLRp7-agvhYo7-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="パスワード変更" vertex="1">
+          <mxGeometry height="30" width="90" x="570" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="HA0F9k9HLRp7-agvhYo7-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ログアウト" vertex="1">
+          <mxGeometry height="30" width="75" x="577.5" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

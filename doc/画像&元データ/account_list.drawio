@@ -1,0 +1,79 @@
+<mxfile host="Electron">
+  <diagram name="ページ-1" id="E1zNeekmkxyfs0QxZk59">
+    <mxGraphModel dx="793" dy="532" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=40;" value="従業員一覧" vertex="1">
+          <mxGeometry height="360" width="520" x="160" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-2" parent="HmpbnAXO3s6x2yZ_BoHI-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="320" width="520" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-25" parent="HmpbnAXO3s6x2yZ_BoHI-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="アカウント作成" vertex="1">
+          <mxGeometry height="50" width="110" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-26" parent="HmpbnAXO3s6x2yZ_BoHI-1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="220" width="450" x="30" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-27" parent="HmpbnAXO3s6x2yZ_BoHI-26" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="73" width="450" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-28" parent="HmpbnAXO3s6x2yZ_BoHI-27" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" value="名前" vertex="1">
+          <mxGeometry height="73" width="224" as="geometry">
+            <mxRectangle height="73" width="224" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-29" parent="HmpbnAXO3s6x2yZ_BoHI-27" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="73" width="226" x="224" as="geometry">
+            <mxRectangle height="73" width="226" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-31" parent="HmpbnAXO3s6x2yZ_BoHI-26" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="74" width="450" y="73" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-32" parent="HmpbnAXO3s6x2yZ_BoHI-31" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" value="〇〇　〇〇" vertex="1">
+          <mxGeometry height="74" width="224" as="geometry">
+            <mxRectangle height="74" width="224" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-33" parent="HmpbnAXO3s6x2yZ_BoHI-31" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="74" width="226" x="224" as="geometry">
+            <mxRectangle height="74" width="226" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-35" parent="HmpbnAXO3s6x2yZ_BoHI-26" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="73" width="450" y="147" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-36" parent="HmpbnAXO3s6x2yZ_BoHI-35" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" value="〇〇　〇〇" vertex="1">
+          <mxGeometry height="73" width="224" as="geometry">
+            <mxRectangle height="73" width="224" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-37" parent="HmpbnAXO3s6x2yZ_BoHI-35" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="73" width="226" x="224" as="geometry">
+            <mxRectangle height="73" width="226" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-39" parent="HmpbnAXO3s6x2yZ_BoHI-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="記録" vertex="1">
+          <mxGeometry height="45" width="60" x="260" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-40" parent="HmpbnAXO3s6x2yZ_BoHI-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" value="編集" vertex="1">
+          <mxGeometry height="47.5" width="60" x="330" y="202.5" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-41" parent="HmpbnAXO3s6x2yZ_BoHI-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="無効化" vertex="1">
+          <mxGeometry height="50" width="70" x="400" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-42" parent="HmpbnAXO3s6x2yZ_BoHI-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="記録" vertex="1">
+          <mxGeometry height="40" width="70" x="260" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-43" parent="HmpbnAXO3s6x2yZ_BoHI-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" value="編集" vertex="1">
+          <mxGeometry height="45" width="50" x="335" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="HmpbnAXO3s6x2yZ_BoHI-44" parent="HmpbnAXO3s6x2yZ_BoHI-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="無効化" vertex="1">
+          <mxGeometry height="42.5" width="70" x="400" y="280" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

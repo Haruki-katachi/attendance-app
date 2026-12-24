@@ -1,0 +1,31 @@
+<mxfile host="Electron">
+  <diagram name="ページ-1" id="faczF9Eah5_ItU-IYCg-">
+    <mxGraphModel dx="793" dy="531" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QXYUHWLiphtC3VxKKLOa-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=40;" value="Vertical Container" vertex="1">
+          <mxGeometry height="290" width="280" x="240" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="QXYUHWLiphtC3VxKKLOa-4" parent="QXYUHWLiphtC3VxKKLOa-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="250" width="280" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="QXYUHWLiphtC3VxKKLOa-6" parent="QXYUHWLiphtC3VxKKLOa-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="XXXX年XX月XX日の○○さんの記録の編集" vertex="1">
+          <mxGeometry height="30" width="250" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QXYUHWLiphtC3VxKKLOa-7" parent="QXYUHWLiphtC3VxKKLOa-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="出勤時間" vertex="1">
+          <mxGeometry height="40" width="230" x="20" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="QXYUHWLiphtC3VxKKLOa-8" parent="QXYUHWLiphtC3VxKKLOa-1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="退勤時間" vertex="1">
+          <mxGeometry height="40" width="230" x="20" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="QXYUHWLiphtC3VxKKLOa-10" parent="QXYUHWLiphtC3VxKKLOa-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="編集" vertex="1">
+          <mxGeometry height="40" width="81" x="54" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="QXYUHWLiphtC3VxKKLOa-12" parent="QXYUHWLiphtC3VxKKLOa-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" value="キャンセル" vertex="1">
+          <mxGeometry height="40" width="81" x="150" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

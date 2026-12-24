@@ -1,0 +1,25 @@
+<mxfile host="Electron">
+  <diagram name="ページ-1" id="3J37Q482JU7PV8mLTgUu">
+    <mxGraphModel dx="793" dy="532" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fM37xRJhDMvX6mutL5Pc-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=50;" value="トップ画面" vertex="1">
+          <mxGeometry height="270" width="290" x="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="fM37xRJhDMvX6mutL5Pc-3" parent="fM37xRJhDMvX6mutL5Pc-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="220" width="290" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="fM37xRJhDMvX6mutL5Pc-4" parent="fM37xRJhDMvX6mutL5Pc-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="出勤：XX:XX" vertex="1">
+          <mxGeometry height="60" width="109" x="21" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="fM37xRJhDMvX6mutL5Pc-5" parent="fM37xRJhDMvX6mutL5Pc-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="退勤：XX:XX" vertex="1">
+          <mxGeometry height="30" width="105" x="145" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="fM37xRJhDMvX6mutL5Pc-6" parent="fM37xRJhDMvX6mutL5Pc-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="出勤" vertex="1">
+          <mxGeometry height="30" width="101" x="94.5" y="190" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
