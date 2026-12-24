@@ -2,7 +2,11 @@
 
 勤怠記録をつけることのできるアプリです
 
-- スクリーンショット（未挿入）：
+- スクリーンショット：  
+  登録画面  
+  ![image1](./doc/screenshot/image1.png)  
+  月別記録画面  
+  ![image2](./doc/screenshot/image2.png)
 
 ## 開発背景・目的
 
@@ -24,3 +28,19 @@
 - バックエンド：Laravel、SQLite
 
 ## 工夫した点
+
+- アカウント作成時の初期パスワードの扱い：アカウント作成時にパスワードを自動生成して平文のパスワードを作成完了時に表示し、そのアカウントの初回ログイン時にパスワード変更を促す仕組みを作りました。
+
+## ローカルでの起動方法
+
+1. Laravel Herdをインストール
+
+2. リポジトリをクローン
+
+```bash
+git clone https://github.com/Haruki-katachi/attendance-app.git
+```
+
+3. Herdにインポート
+
+4. http://attendance-app.test にブラウザで接続
